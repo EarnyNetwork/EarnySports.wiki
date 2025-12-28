@@ -1,1 +1,1 @@
-Welcome to Earny Sports Highlights 
+Welcome to Earny Sports Highlights,  your favorite sports entertainment dial. 
